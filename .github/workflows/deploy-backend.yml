@@ -35,4 +35,4 @@ jobs:
         run: docker build -t maneja-tus-gastos-backend:latest .
 
       - name: 🚀 Deploy a Render.com
-        run: curl -s -X POST "${{ secrets.RENDER_DEPLOY_HOOK_URL }}"# 📁 Pega aquí el contenido del README → Parte 2.1 (deploy-backend.yml)
+        run: curl -s -X POST "${{ secrets.RENDER_DEPLOY_HOOK_URL }}"
